@@ -1,6 +1,6 @@
 # sold — otomatik rapor
 
-_Son güncelleme: 2026-12-07 20:20 UTC · GitHub Actions (bilgisayar gerekmez)_
+_Son güncelleme: 2026-12-15 02:58 UTC · GitHub Actions (bilgisayar gerekmez)_
 
 ## KFE — TCMB konut fiyat endeksi (ekspertiz tabanlı)
 - Gözlem: **202 ay** · son ay **2026-10 = 240.93**
